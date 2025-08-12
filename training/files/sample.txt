@@ -1,0 +1,1 @@
+This is a sample file for copy play in the ansible lab.

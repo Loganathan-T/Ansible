@@ -1,0 +1,5 @@
+- name: Apply training to all hosts
+  hosts: all
+  gather_facts: no
+  roles:
+    - training

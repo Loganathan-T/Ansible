@@ -1,0 +1,9 @@
+- name: Install Ansible using dnf
+  hosts: all
+  become: true
+  gather_facts: no
+  tasks:
+    - name: Ansible installed
+      ansible.builtin.dnf:
+        name: ansible
+        state: present
